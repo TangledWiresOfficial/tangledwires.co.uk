@@ -20,11 +20,12 @@ export function StationaryPageClient() {
       <Content>
         <p>Stationary is an app for tracking which train and metro stations you&apos;ve visited in Great Britain. </p>
         <Title headingLevel="h2">Get Stationary</Title>
+        <Title headingLevel="h3">Desktop</Title>
+        <p>Windows, macOS, Linux: <Link href="https://github.com/TangledWiresOfficial/Stationary/releases/latest">https://github.com/TangledWiresOfficial/Stationary/releases/latest</Link></p>
         <Title headingLevel="h3">iOS</Title>
         <p>App Store: TBD</p>
         <Title headingLevel="h3">Android</Title>
-        <p>Play Store: TBD</p>
-        <p>APK Download (Unstable): <Link href="https://github.com/TangledWiresOfficial/Stationary/releases/latest">https://github.com/TangledWiresOfficial/Stationary/releases/latest</Link></p>
+        <p>Play Store: <Link href="https://play.google.com/store/apps/details?id=uk.co.tangledwires.stationary">https://play.google.com/store/apps/details?id=uk.co.tangledwires.stationary</Link></p>
         <Title headingLevel="h3">Online</Title>
         <p>You can also use Stationary online at <Link href="https://stationary.tangledwires.co.uk/">https://stationary.tangledwires.co.uk/</Link></p>
         <Title headingLevel="h2">Stationary Sync</Title>
