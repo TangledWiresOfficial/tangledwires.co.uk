@@ -1,5 +1,5 @@
-import type {Metadata} from 'next';
-import {StationaryPageClient} from "@/app/projects/stationary/StationaryPageClient";
+import type { Metadata } from "next";
+import { StationaryPageClient } from "@/app/projects/stationary/StationaryPageClient";
 
 export const metadata: Metadata = {
   title: "Stationary",

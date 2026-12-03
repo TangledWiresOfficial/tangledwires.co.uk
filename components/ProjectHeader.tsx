@@ -1,5 +1,5 @@
-import {Flex, FlexItem, Title} from "@patternfly/react-core";
-import Image, {ImageProps} from "next/image";
+import { Flex, FlexItem, Title } from "@patternfly/react-core";
+import Image, { ImageProps } from "next/image";
 
 export type ProjectHeaderProps = {
   readonly title: string;
@@ -8,14 +8,17 @@ export type ProjectHeaderProps = {
   readonly imageAlt: string;
 };
 
-export function ProjectHeader({ title, description, image, imageAlt }: ProjectHeaderProps) {
+export function ProjectHeader({
+  title,
+  description,
+  image,
+  imageAlt,
+}: ProjectHeaderProps) {
   return (
     <Flex style={{ alignItems: "center" }}>
       <FlexItem>
         <Title headingLevel="h1">{title}</Title>
-        <p>
-          {description}
-        </p>
+        <p>{description}</p>
       </FlexItem>
       <FlexItem>
         <Image src={image} alt={imageAlt} height="450" />

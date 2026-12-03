@@ -1,5 +1,5 @@
-import type {Metadata} from "next";
-import {AccountDeletionPageClient} from "./AccountDeletionPageClient";
+import type { Metadata } from "next";
+import { AccountDeletionPageClient } from "./AccountDeletionPageClient";
 
 export const metadata: Metadata = {
   title: "TangledWires Account Deletion",

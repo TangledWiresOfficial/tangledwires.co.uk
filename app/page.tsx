@@ -1,7 +1,7 @@
 "use client";
 
-import {Gallery, PageSection, Title} from "@patternfly/react-core";
-import {PageHeader} from "@/components/PageHeader";
+import { Gallery, PageSection, Title } from "@patternfly/react-core";
+import { PageHeader } from "@/components/PageHeader";
 import { ProjectCard } from "@/components/ProjectCard";
 import StationaryIcon from "@/app/projects/stationary/icon.png";
 

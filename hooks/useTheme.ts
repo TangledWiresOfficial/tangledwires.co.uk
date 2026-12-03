@@ -1,10 +1,13 @@
-import {useEffect} from "react";
+import { useEffect } from "react";
 
 export type Theme = "light" | "dark" | "system";
 
 export function useTheme() {
   useEffect(() => {
-    const systemTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    const systemTheme = window.matchMedia("(prefers-color-scheme: dark)")
+      .matches
+      ? "dark"
+      : "light";
 
     if (systemTheme === "dark") {
       document.documentElement.classList.add("pf-v6-theme-dark");
@@ -15,7 +18,10 @@ export function useTheme() {
     }
 
     return () => {
-      document.documentElement.classList.remove("pf-v6-theme-light", "pf-v6-theme-dark");
+      document.documentElement.classList.remove(
+        "pf-v6-theme-light",
+        "pf-v6-theme-dark",
+      );
     };
   }, []);
 }

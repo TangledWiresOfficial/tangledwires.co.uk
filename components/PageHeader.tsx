@@ -1,8 +1,16 @@
-import {Content, Flex, FlexItem, PageSection} from "@patternfly/react-core";
-import {useId} from "react";
+import { Content, Flex, FlexItem, PageSection } from "@patternfly/react-core";
+import { useId } from "react";
 import * as React from "react";
 
-export function PageHeader({ title, description, actions }: { title?: React.ReactNode, description?: React.ReactNode, actions?: React.ReactNode }) {
+export function PageHeader({
+  title,
+  description,
+  actions,
+}: {
+  title?: React.ReactNode;
+  description?: React.ReactNode;
+  actions?: React.ReactNode;
+}) {
   const titleId = useId();
 
   return (
@@ -14,9 +22,7 @@ export function PageHeader({ title, description, actions }: { title?: React.Reac
             {description && <p>{description}</p>}
           </Content>
         </FlexItem>
-        <FlexItem align={{ default: "alignRight" }}>
-          {actions}
-        </FlexItem>
+        <FlexItem align={{ default: "alignRight" }}>{actions}</FlexItem>
       </Flex>
     </PageSection>
   );

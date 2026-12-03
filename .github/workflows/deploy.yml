@@ -38,6 +38,8 @@ jobs:
 
       - run: npm run lint -- --no-fix --max-warnings=0
 
+      - run: npx prettier . --check
+
       - name: Setup Pages
         id: setup_pages
         uses: actions/configure-pages@v5

@@ -1,4 +1,4 @@
-import {Metadata} from "next";
+import { Metadata } from "next";
 import { LegalPageClient } from "./LegalPageClient";
 
 export const metadata: Metadata = {

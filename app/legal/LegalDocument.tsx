@@ -1,8 +1,8 @@
 "use client";
 
-import {LastUpdated} from "@/components/LastUpdated";
-import {Content, PageSection} from "@patternfly/react-core";
-import {JSX} from "react";
+import { LastUpdated } from "@/components/LastUpdated";
+import { Content, PageSection } from "@patternfly/react-core";
+import { JSX } from "react";
 
 export type LegalDocumentProps = {
   readonly content: JSX.Element;
@@ -14,9 +14,7 @@ export function LegalDocument({ content, file }: LegalDocumentProps) {
     <PageSection>
       <LastUpdated file={file} />
       <br />
-      <Content>
-        {content}
-      </Content>
+      <Content>{content}</Content>
     </PageSection>
   );
 }
