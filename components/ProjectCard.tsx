@@ -7,8 +7,8 @@ import {
   Icon,
 } from "@patternfly/react-core";
 import Image, { ImageProps } from "next/image";
-import Link from "next/link";
 import { ReactNode } from "react";
+import { LinkButton } from "./LinkButton";
 
 export function ProjectCard({
   icon,
@@ -31,7 +31,7 @@ export function ProjectCard({
       <CardTitle>{name}</CardTitle>
       <CardBody>{description}</CardBody>
       <CardFooter>
-        <Link href={pageUrl}>Read more</Link>
+        <LinkButton href={pageUrl}>Read more</LinkButton>
       </CardFooter>
     </Card>
   );
