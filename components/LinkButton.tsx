@@ -5,7 +5,7 @@ export function LinkButton({ children, href, ...props }: ButtonProps) {
   return (
     <Button
       {...props}
-      component={(props: any) => (
+      component={(props) => (
         <Link {...props} href={href}>
           {children}
         </Link>
