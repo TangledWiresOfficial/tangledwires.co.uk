@@ -6,6 +6,7 @@ import "@fortawesome/fontawesome-svg-core/styles.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://tangledwires.co.uk"),
   title: { absolute: "TangledWires", template: "%s | TangledWires" },
   creator: "TangledWires",
   openGraph: {
