@@ -90,7 +90,8 @@ export function LayoutClient({
           <br />
           Registered in England and Wales &middot; Registered Number: 16997164
           <br />
-          Registered Office: 20 Wenlock Road, London, England, N1 7GU - Legal mail only
+          Registered Office: 20 Wenlock Road, London, England, N1 7GU - Legal
+          mail only
         </p>
       </PageSection>
       <PageSection>
