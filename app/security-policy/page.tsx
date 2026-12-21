@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Text from "./text.mdx";
-import { LegalDocument } from "../LegalDocument";
+import { TextDocument } from "@/components/TextDocument";
 
 export const metadata: Metadata = {
   title: "Security Policy",
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function SecurityPolicyPage() {
   return (
-    <LegalDocument
+    <TextDocument
       content={<Text />}
       file="app/legal/security-policy/text.mdx"
     />

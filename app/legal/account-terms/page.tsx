@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Text from "./text.mdx";
-import { LegalDocument } from "../LegalDocument";
+import { TextDocument } from "@/components/TextDocument";
 
 export const metadata: Metadata = {
   title: "TangledWires Account Terms of Service",
@@ -11,6 +11,6 @@ export const metadata: Metadata = {
 
 export default function AccountTermsPage() {
   return (
-    <LegalDocument content={<Text />} file="app/legal/account-terms/text.mdx" />
+    <TextDocument content={<Text />} file="app/legal/account-terms/text.mdx" />
   );
 }

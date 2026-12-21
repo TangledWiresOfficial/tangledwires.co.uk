@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Text from "./text.mdx";
-import { LegalDocument } from "../LegalDocument";
+import { TextDocument } from "@/components/TextDocument";
 
 export const metadata: Metadata = {
   title: "Stationary Sync Terms of Service",
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function AccountTermsPage() {
   return (
-    <LegalDocument
+    <TextDocument
       content={<Text />}
       file="app/legal/stationary-sync-terms/text.mdx"
     />
