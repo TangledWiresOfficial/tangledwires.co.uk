@@ -41,7 +41,12 @@ export function LayoutClient({
 
   // There's more data in the response, but this is all we actually use
   const statusData = useRemoteData<{
-    data: { attributes: { aggregate_state: string } };
+    data: {
+      attributes: {
+        aggregate_state:
+          "operational" | "degraded" | "downtime" | "maintenance";
+      };
+    };
   }>("https://status.tangledwires.co.uk/index.json");
 
   const masthead = (
@@ -167,7 +172,8 @@ export function LayoutClient({
           style={{ height: "100%" }}
         >
           {statusData &&
-            statusData.data.attributes.aggregate_state !== "operational" && (
+            (statusData.data.attributes.aggregate_state === "degraded" ||
+              statusData.data.attributes.aggregate_state === "downtime") && (
               <FlexItem>
                 <Alert
                   isInline
@@ -176,6 +182,26 @@ export function LayoutClient({
                   title={
                     <p>
                       Some of our services are currently experiencing outages.
+                      Please visit{" "}
+                      <a href="https://status.tangledwires.co.uk/">
+                        https://status.tangledwires.co.uk/
+                      </a>{" "}
+                      to find out more.
+                    </p>
+                  }
+                />
+              </FlexItem>
+            )}
+          {statusData &&
+            statusData.data.attributes.aggregate_state === "maintenance" && (
+              <FlexItem>
+                <Alert
+                  isInline
+                  isPlain
+                  variant="info"
+                  title={
+                    <p>
+                      Some of our services are currently under maintenance.
                       Please visit{" "}
                       <a href="https://status.tangledwires.co.uk/">
                         https://status.tangledwires.co.uk/
