@@ -31,6 +31,7 @@ import {
   faMastodon,
   faThreads,
 } from "@fortawesome/free-brands-svg-icons";
+import { useStyle } from "@/hooks/useStyle";
 
 import "@patternfly/react-core/dist/styles/base.css";
 
@@ -38,6 +39,7 @@ export function LayoutClient({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   useTheme();
+  useStyle();
 
   // There's more data in the response, but this is all we actually use
   const statusData = useRemoteData<{
