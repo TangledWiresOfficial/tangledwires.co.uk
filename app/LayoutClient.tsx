@@ -88,6 +88,7 @@ export function LayoutClient({
   const footer = (
     <PageFooter>
       <PageSection>
+        <Link href="https://docs.tangledwires.co.uk/">Docs</Link> &middot;{" "}
         <Link href="/legal">Legal</Link> &middot;{" "}
         <Link href="/security-policy">Security Policy</Link> &middot;{" "}
         <Link href="https://status.tangledwires.co.uk/">Service Status</Link>
