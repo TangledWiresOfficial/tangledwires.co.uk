@@ -43,10 +43,6 @@ export function LegalPageClient() {
                 Stationary Sync Privacy Policy
               </Link>
             </li>
-            <br />
-            <li>
-              <Link href="/legal/security-policy">Security Policy</Link>
-            </li>
           </ul>
         </div>
       </PageSection>

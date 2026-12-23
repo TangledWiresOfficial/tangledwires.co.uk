@@ -89,6 +89,7 @@ export function LayoutClient({
     <PageFooter>
       <PageSection>
         <Link href="/legal">Legal</Link> &middot;{" "}
+        <Link href="/security-policy">Security Policy</Link> &middot;{" "}
         <Link href="https://status.tangledwires.co.uk/">Service Status</Link>
         <p>
           &copy; 2026 TangledWires Ltd
