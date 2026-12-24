@@ -19,7 +19,7 @@ export default function Home() {
           <ProjectCard
             icon={StationaryIcon}
             name="Stationary"
-            description="An app for tracking which train and metro stations you've visited in Great Britain"
+            description="Stationary is an app for tracking which train and metro stations you've visited in Great Britain"
             pageUrl="/projects/stationary"
           />
         </Gallery>
