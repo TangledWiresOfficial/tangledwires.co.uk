@@ -5,8 +5,8 @@ on:
   push:
     branches: [main]
     paths:
-      - "legal/stationary-sync-terms.md"
-      - "legal/stationary-sync-privacy.md"
+      - "app/legal/stationary-sync-terms/text.mdx"
+      - "app/legal/stationary-sync-privacy/text.mdx"
 
 jobs:
   reset-client-consent:
